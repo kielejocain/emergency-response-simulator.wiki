@@ -5,3 +5,5 @@ This simulator is being built by [Hack Oregon](http://www.hackoregon.org) volunt
 ## Important Pages
 
 [Meeting Notes](Meeting-Notes)
+
+[Project Design](Project-Design)
